@@ -3,8 +3,8 @@
 [![CI](https://github.com/dkurokawa/ppn-hub-free-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/dkurokawa/ppn-hub-free-mcp/actions/workflows/ci.yml)
 
 **Keyless, read-only MCP entry point for [PPN Hub](https://ppn-hub.com)** — try
-75 public APIs (weather, elevation, Japanese addresses, environment, science,
-civic data) from any MCP client with **zero signup**.
+30 public APIs (208 GET read endpoints: weather, elevation, Japanese addresses,
+environment, science, civic data) from any MCP client with **zero signup**.
 
 ```
 https://mcp-free.ppn-hub.com/mcp        (Streamable HTTP)
@@ -14,7 +14,7 @@ https://mcp-free.ppn-hub.com/mcp        (Streamable HTTP)
 
 | Tool                | Free tier behaviour                                                        |
 | ------------------- | -------------------------------------------------------------------------- |
-| `search_apis`       | Full anonymous discovery across the public surface (484 endpoints)         |
+| `search_apis`       | Full anonymous discovery across the whole public surface                   |
 | `execute_api`       | **Allowlisted GET read endpoints run without a key** (see `allowlist.json`) |
 | `environment_brief` | Works without a key; costs 10 units of the daily budget (it fans out)      |
 
